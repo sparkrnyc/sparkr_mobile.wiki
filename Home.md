@@ -13,7 +13,7 @@ Welcome to the sparkr_mobile wiki!
 </ion-header>
 ```
 
-```html
+```javascript
 this.authService.login(moduleId, details)
     .then( (user) => {
 
@@ -51,4 +51,10 @@ this.authService.login(moduleId, details)
       console.log(errors);
     });
 }
+```
+
+```html
+<ion-tabs #myTabs >
+  <ion-tab [root]="tab1Root" tabTitle="MySparkr" tabIcon="link" tabBadge="2" tabBadgeStyle="danger"></ion-tab>
+
 ```
